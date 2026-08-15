@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://file.garden/aY2KYAKKkg6nubAI/Untitled1038_20260815153721.png" width="350" />
+  <img src="https://file.garden/aY2KYAKKkg6nubAI/Untitled1038_20260815153721.png" width="450" />
 </p
 
 <p align="center">
@@ -14,8 +14,10 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://file.garden/aY2KYAKKkg6nubAI/Untitled1039_20260815154449.png" />
+  <img src="https://file.garden/aY2KYAKKkg6nubAI/Untitled1039_20260815160437.png" />
 </p
+
+　<p align="center">![](https://komarev.com/ghpvc/?username=2ft-high&label=🎹&color=787AB9)
 
 <p align="center">
   <img src="https://file.garden/aY2KYAKKkg6nubAI/Untitled1039_20260815160333.png" />
